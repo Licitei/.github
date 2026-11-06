@@ -23,5 +23,6 @@ Também mantemos pesquisa aplicada em modelos menores para tarefas específicas 
 
 ## Links
 
+- [Site](https://www.licitei.com.br)
 - [App](https://app.licitei.com.br)
 - [Hugging Face](https://huggingface.co/Licitei)
